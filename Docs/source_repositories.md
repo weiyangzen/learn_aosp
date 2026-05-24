@@ -121,16 +121,16 @@ Use branch-specific manifests such as `common-android-mainline`, `common-android
 
 `prebuilts/*` projects are artifacts or interface snapshots. Pair them with source equivalents where possible.
 
-| Prebuilt area | Source-equivalent repositories |
-|---|---|
-| LLVM/Clang prebuilts | https://android.googlesource.com/toolchain/llvm_android/ , https://android.googlesource.com/toolchain/llvm-project/ |
-| Rust prebuilts | https://android.googlesource.com/toolchain/android_rust/ , https://android.googlesource.com/toolchain/rustc/ |
-| JDK prebuilts | https://android.googlesource.com/platform/prebuilts/jdk/jdk17/ |
-| Go prebuilts | https://android.googlesource.com/toolchain/go/ |
-| GCC/binutils legacy prebuilts | https://android.googlesource.com/toolchain/gcc/ , https://android.googlesource.com/toolchain/binutils/ |
-| NDK prebuilts | https://android.googlesource.com/platform/ndk/ plus bionic/libc headers, LLVM toolchain, sysroot/platform sources. |
-| Kernel prebuilts | `kernel/manifest`, especially `kernel/common`, `kernel/build`, and selected device/common branches. |
-| Android emulator prebuilts | `platform/external/qemu`, virtual device repositories, and emulator-adjacent platform repos below. |
+| Prebuilt area | Source-equivalent repositories | Source manifest status |
+|---|---|---|
+| LLVM/Clang prebuilts | https://android.googlesource.com/toolchain/llvm_android/ , https://android.googlesource.com/toolchain/llvm-project/ | Source-equivalent repos included. |
+| Rust prebuilts | https://android.googlesource.com/toolchain/android_rust/ , https://android.googlesource.com/toolchain/rustc/ | Source-equivalent repos included. |
+| JDK prebuilts | `platform/prebuilts/jdk/*` | Binary dependency only; excluded from the source fetch manifest. |
+| Go prebuilts | https://android.googlesource.com/toolchain/go/ | Source-equivalent repo included. |
+| GCC/binutils legacy prebuilts | https://android.googlesource.com/toolchain/gcc/ , https://android.googlesource.com/toolchain/binutils/ | Source-equivalent repos included. |
+| NDK prebuilts | https://android.googlesource.com/platform/ndk/ plus bionic/libc headers, LLVM toolchain, sysroot/platform sources. | Source repos included; binary prebuilts excluded. |
+| Kernel prebuilts | `kernel/manifest`, especially `kernel/common`, `kernel/build`, and selected device/common branches. | Source/manifest repos included; binary prebuilts excluded. |
+| Android emulator prebuilts | `platform/external/qemu`, virtual device repositories, and emulator-adjacent platform repos below. | Source repos included; binary prebuilts excluded. |
 
 When a prebuilt has no public source-equivalent repository, record it as a binary/input dependency, not source.
 

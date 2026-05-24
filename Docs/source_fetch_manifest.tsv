@@ -56,7 +56,6 @@ toolchain-llvm_android	https://android.googlesource.com/toolchain/llvm_android	s
 toolchain-llvm-project	https://android.googlesource.com/toolchain/llvm-project	sources/toolchain/llvm-project
 toolchain-android_rust	https://android.googlesource.com/toolchain/android_rust	sources/toolchain/android_rust
 toolchain-rustc	https://android.googlesource.com/toolchain/rustc	sources/toolchain/rustc
-toolchain-jdk	https://android.googlesource.com/platform/prebuilts/jdk/jdk17	sources/toolchain/jdk
 toolchain-go	https://android.googlesource.com/toolchain/go	sources/toolchain/go
 toolchain-gcc	https://android.googlesource.com/toolchain/gcc	sources/toolchain/gcc
 toolchain-binutils	https://android.googlesource.com/toolchain/binutils	sources/toolchain/binutils
