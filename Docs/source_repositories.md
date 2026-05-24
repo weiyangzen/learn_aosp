@@ -125,7 +125,7 @@ Use branch-specific manifests such as `common-android-mainline`, `common-android
 |---|---|
 | LLVM/Clang prebuilts | https://android.googlesource.com/toolchain/llvm_android/ , https://android.googlesource.com/toolchain/llvm-project/ |
 | Rust prebuilts | https://android.googlesource.com/toolchain/android_rust/ , https://android.googlesource.com/toolchain/rustc/ |
-| JDK prebuilts | https://android.googlesource.com/toolchain/jdk/ |
+| JDK prebuilts | https://android.googlesource.com/platform/prebuilts/jdk/jdk17/ |
 | Go prebuilts | https://android.googlesource.com/toolchain/go/ |
 | GCC/binutils legacy prebuilts | https://android.googlesource.com/toolchain/gcc/ , https://android.googlesource.com/toolchain/binutils/ |
 | NDK prebuilts | https://android.googlesource.com/platform/ndk/ plus bionic/libc headers, LLVM toolchain, sysroot/platform sources. |
@@ -156,8 +156,8 @@ When a prebuilt has no public source-equivalent repository, record it as a binar
 |---|---|---|
 | Android emulator / QEMU | https://android.googlesource.com/platform/external/qemu/ | Use emulator branches such as `emu-master-dev` where relevant. |
 | legacy qemu-android | https://android.googlesource.com/platform/external/qemu-android/ | Historical/legacy split. |
-| Goldfish device | https://android.googlesource.com/platform/device/generic/goldfish/ | Emulator device configuration. |
-| Cuttlefish device | https://android.googlesource.com/platform/device/google/cuttlefish/ | Virtual Android device. |
+| Goldfish device | https://android.googlesource.com/device/generic/goldfish/ | Emulator device configuration. |
+| Cuttlefish device | https://android.googlesource.com/device/google/cuttlefish/ | Virtual Android device. |
 | gfxstream | https://android.googlesource.com/platform/hardware/google/gfxstream/ | Graphics virtualization. |
 | crosvm | https://android.googlesource.com/platform/external/crosvm/ | Virtualization component when manifest-selected. |
 | netsim | https://android.googlesource.com/platform/tools/netsim/ | Network simulation. |
